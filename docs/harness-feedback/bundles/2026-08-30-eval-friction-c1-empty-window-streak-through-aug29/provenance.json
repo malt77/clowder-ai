@@ -1,0 +1,21 @@
+{
+  "verdictId": "2026-08-30-eval-friction-c1-empty-window-streak-through-aug29",
+  "rawInputs": [
+    {
+      "path": "docs/harness-feedback/bundles/2026-08-30-eval-friction-c1-empty-window-streak-through-aug29/raw/rollup-report.json",
+      "sha256": "aff6a7260eae495220628bd3d36cb4a979116a82ac5f654330ef6d8b5053f960"
+    },
+    {
+      "path": "docs/harness-feedback/bundles/2026-08-30-eval-friction-c1-empty-window-streak-through-aug29/raw/measurement-validity.json",
+      "sha256": "8005df8884054be4d1342e663f03e885a7f897e363c7e143a41600cdd96a7506"
+    }
+  ],
+  "generatedAt": "2026-08-30T03:07:42.000Z",
+  "generator": {
+    "name": "eval-friction-live-verdict",
+    "version": "2"
+  },
+  "sanitizeRulesVersion": "f267-friction-measurement-v1",
+  "sourceThreadId": "thread_eval_friction",
+  "sourceMessageId": "0001788058799921-000067-d0880ae9"
+}
